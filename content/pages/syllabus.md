@@ -3,8 +3,6 @@ content_type: page
 description: This syllabus section provides the course description, an archive of
   syllabi from different terms, a list of books for the course, and information on
   assignments.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Syllabus
@@ -43,7 +41,7 @@ Cook, James. _Journals of Captain Cook_. New York, NY: Penguin, 2000. ISBN: 9780
 
 Crais, Clifton, and Pamela Scully. _Sara Baartman and the Hottentot Venus: A Ghost Story and a Biography_. Princeton, NJ: Princeton University Press, 2010. ISBN: 9780691147963.
 
-Darwin, Charles. [_Voyage of the Beagle_](http://darwin-online.org.uk/EditorialIntroductions/Freeman_JournalofResearches.html). New York, NY: Modern Library, 2001. ISBN: 9780375756801.
+Darwin, Charles. {{% resource_link "b557cc68-4568-418e-a724-641e2b01c8e1" "_Voyage of the Beagle_" %}}. New York, NY: Modern Library, 2001. ISBN: 9780375756801.
 
 Davis, Mike. _Late Victorian Holocausts: El Nino Famines and the Making of the Third World_. New York, NY: Verso, 2002. ISBN: 9781859843826.
 
@@ -63,7 +61,7 @@ Ritvo, Harriet. _The Platypus and The Mermaid: And Other Figments of the Classif
 
 Rudwick, Martin J. S. _Scenes from Deep Time: Early Pictorial Representations of the Prehistoric World_. Chicago, IL: University of Chicago Press, 1995. ISBN: 9780226731056.
 
-Wallace, Alfred Russel. _The Malay Archipelago_. ([Volume 1](http://www.gutenberg.org/ebooks/2530), [Volume 2](http://www.gutenberg.org/ebooks/2539)) Singapore: Periplus, 2008. ISBN: 9780794605636.
+Wallace, Alfred Russel. _The Malay Archipelago_. ({{% resource_link "523e99cf-a9f5-4d27-869d-56e11e690c6e" "Volume 1" %}}, {{% resource_link "4d8a2437-6550-4a93-b330-4e1b376107ba" "Volume 2" %}}) Singapore: Periplus, 2008. ISBN: 9780794605636.
 
 Assignments
 -----------

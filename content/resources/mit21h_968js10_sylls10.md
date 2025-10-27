@@ -4,8 +4,6 @@ description: This resource contains information related to syllabus archive for 
 file: /courses/21h-968j-nature-environment-and-empire-spring-2010/59372de0f1ff2138eb775503d059adf0_MIT21H_968JS10_syllS10.pdf
 file_size: 48477
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile

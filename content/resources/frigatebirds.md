@@ -5,8 +5,6 @@ description: Several frigate birds perched in a tree. One male has his red gular
 file: /courses/21h-968j-nature-environment-and-empire-spring-2010/08878224e4d13d66d99113ce795de1b3_frigatebirds.jpg
 file_size: 75068
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: Several frigate birds perched in a tree. One male has his red gular pouch
     prominently inflated.

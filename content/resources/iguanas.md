@@ -4,8 +4,6 @@ description: Two iguanas on a smooth rock.
 file: /courses/21h-968j-nature-environment-and-empire-spring-2010/dbda1bc9e26933229a9206b4cef3ca01_iguanas.jpg
 file_size: 64363
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: Two iguanas on a smooth rock.
   credit: 'Credit: Courtesy of Harriet Ritvo. Used with permission.'

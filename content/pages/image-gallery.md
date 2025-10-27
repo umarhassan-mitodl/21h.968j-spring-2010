@@ -2,8 +2,6 @@
 content_type: page
 description: This section contains photos of animals and plants in the Galapagos Islands
   taken by Prof. Ritvo in 2001.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Image Gallery

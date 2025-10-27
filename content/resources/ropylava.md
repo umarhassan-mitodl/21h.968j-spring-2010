@@ -4,8 +4,6 @@ description: A large desolate field of ropy lava.
 file: /courses/21h-968j-nature-environment-and-empire-spring-2010/cc8f0d14754850f4a26988a2988bc3d7_ropylava.jpg
 file_size: 33665
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: A large desolate field of ropy lava.
   credit: 'Credit: Courtesy of Harriet Ritvo. Used with permission.'

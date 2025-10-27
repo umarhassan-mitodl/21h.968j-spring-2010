@@ -4,8 +4,6 @@ description: A rocky slope plunges down to the ocean.
 file: /courses/21h-968j-nature-environment-and-empire-spring-2010/14f2a754c05195196890f1f48e3bb14f_rockyshore.jpg
 file_size: 34838
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: A rocky slope plunges down to the ocean.
   credit: 'Credit: Courtesy of Harriet Ritvo. Used with permission.'
